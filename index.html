@@ -82,7 +82,7 @@
       <!-- seção sobre o autor  -->
 <section id="about" class="section-container">
 
-    <div class="about-container">
+   <!--  <div class="about-container">
 
         <div class="about-image">
             <img 
@@ -114,11 +114,11 @@
                     <a href="" class="botao">
                         GitHub
                     </a>
-
+             
                     <a href="" class="botao-outline">
                         Currículo
                     </a>
-
+ -<!-- ->
                 </div>
 
                 <div class="data-container">
@@ -140,7 +140,7 @@
         </div>
 
     </div>
-
+ -->
 </section>
 
 
@@ -152,7 +152,7 @@
         <!-- Swiper Container -->
         <div class="swiper projects-swiper">
           <div class="swiper-wrapper">
-            <div class="swiper-slide">
+  <!--           <div class="swiper-slide">
               <article class="project-card">
                 <figure class="project-image">
                   <img
@@ -179,7 +179,7 @@
                   </div>
                 </div>
               </article>
-            </div>
+            </div> -->
           </div>
 
           <!-- Botões de navegação -->
@@ -216,7 +216,15 @@
               </article>
 
               <!-- Formulário -->
-               <form id="formulario" action="sucesso.html">
+              <!--  <form id="formulario" action="sucesso.html">-->
+ 
+                <form 
+                id="formulario" 
+                action="https://formsubmit.co/f4f7d45fb19e5dc986fe09ed0c34ac01"
+                method="POST" >
+
+                <input type="hidden" name="_next" value="http://localhost:5500/sucesso.html">
+                <input type="hidden" name="_captcha" value="false">
 
                 <label for="nome">Nome</label>
                 <input id="nome" name="nome" type="text" placeholder="Digite o seu nome completo">
@@ -245,5 +253,12 @@
     <footer>
         Desenvolvido por Mirelly Santos - 2026
     </footer>
+
+    <!-- SWIPER JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Script JavaScript-->
+    <script src="assets/js/script.js"></script>
+
   </body>
 </html>
